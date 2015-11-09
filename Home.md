@@ -65,11 +65,14 @@ e.x:
 	<li>Item 3</li>
 </ol>
 ```
-### More on ordered lists
+### More on ordered lists:
+
 The type of “numbering” can be specified by the type attribute
 type=“A” and type=“a” mean capital and lowercase letters.
 type=“I” and type=“i” mean capital and lowercase roman numerals.
+
 ### Containers:
+
 We need containers in HTML otherwise content could only flow from top to bottom. 
 The `<div>` tag describes a basic kind of container. 
 The other containers do the same thing as the <div> tag but mean something different. So, it is good practice to use them whenever applicable.
@@ -78,17 +81,20 @@ The `<aside>` tag specifies content related to surrounding content, like a sideb
 The `<header>` tag should contain navigation links or heading elements for a webpage, or a section or article.
 The `<main>` tag specifies the main content of a webpage, and should only exist once in an HTML document.
 The `<section>` tag specifies a section of a webpage that contains content with a similar theme.
-e.x:		<div>HTML elements.</div>
+e.x:		`<div>HTML elements.</div>`
 
 			Other containers:
-			<article>
+			`<article>
 			<aside>
 			<header>
 			<main>
-			<section>
+			<section>`
 Now we have a basic ability to describe content in an HTML document, but we how do we make it look pretty? This is were CSS comes in.
-CSS is a language for styling HTML elements and can be integrated with HTML in 3 ways.
-# CSS Syntax:
+
+# Welcome to CSS!
+
+CSS is a language for styling HTML elements and can be integrated with HTML in 3 ways, which will be described later.
+CSS Syntax:
 The structure of a statement in CSS involves selecting an HTML element(s), followed be a list of properties separated by semicolons that describe the visual style. 
 e.x:
 element {
