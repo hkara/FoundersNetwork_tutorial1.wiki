@@ -32,7 +32,7 @@ The <li> element describes a list item, and is the same for unordered and ordere
 e.x: 
 
 ### Unordered List							
-```
+```html
 <ul>													
 	<li>Item 1</li>							
 	<li>Item 2</li>							
