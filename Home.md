@@ -12,25 +12,26 @@ this is how you create a heading:
 ``<h1> My First Heading </h1>``
 by changing the number after h, i.e h1 from 1 to 6, you can adjust the default font size. h1 is the most important heading you want to denote in your webpage, while h6 is the least important title. 
 However the heading should not be used to make the text larger or bold, as CSS is used for that. Tags describe what king of content, ex, title, paragraph etc, is between them, not necessarily the style of that content.
-The <p> element describes a paragraph. By default, any amount of whitespace/spaces between words in a paragraph translates to one space. Likewise, line breaks (pressing enter) translate into one space.
-<p>My first paragraph.</p>
-To insert a line break, we can use the <br> tag.
-e.x <p>My first<br>paragraph.</p>
-note that the <br> tags don’t need a closing tag, because it wouldn’t make sense to have content between them.
-<br> tags can be placed outside paragraphs as well.
-to have a link appear in your website, you would us the <a> tag, and specify the link’s address in the href attribute.
-e.x: <a href=“url”>My First Link</a>
+The `<p>` element describes a paragraph. By default, any amount of whitespace/spaces between words in a paragraph translates to one space. Likewise, line breaks (pressing enter) translate into one space.
+`<p>My first paragraph.</p>`
+To insert a line break, we can use the `<br>` tag.
+e.x `<p>My first<br>paragraph.</p>` note that the `<br>` tags don’t need a closing tag, because it wouldn’t make sense to have content between them.
+`<br>` tags can be placed outside paragraphs as well.
+to have a link appear in your website, you would us the `<a>` tag, and specify the link’s address in the href attribute.
+e.x: `<a href=“url”>My First Link</a>`
 Bookmarks allow readers to jump to specific parts of the webpage. First you need to add the id attribute to the location you want to be able to jump to. Id attributes are unique, no two elements on the webpage should share the same id. Next, we add a link anywhere on the webpage and link to our element (the heading) by specifying #the_id_we_want to go to as the url in the href attribute of the link.
-e.x:		<a href=“#there”>Go to My Heading</a>
-			<h1 id=“there”>My Heading</h1>
-Images are described by the <img> tag, and the source file of the image is specified in the src attribute.
-<img> tags also don’t need a closing tag because it would’t make sense to have content between them as the tag is enough to describe the image. 
-e.x: <img src=“url”>
-Creating Lists:
+e.x:		`<a href=“#there”>Go to My Heading</a>`
+			`<h1 id=“there”>My Heading</h1>`
+Images are described by the `<img>` tag, and the source file of the image is specified in the src attribute.
+`<img>`tags also don’t need a closing tag because it would’t make sense to have content between them as the tag is enough to describe the image. 
+e.x: `<img src=“url”>`
+# Creating Lists:
 The <ul> element describes an unordered list, where each item has a bullet point next to it by default.
 The <ol> element describes an ordered list, where items are numbered by default.
 The <li> element describes a list item, and is the same for unordered and ordered lists.
-e.x: Unordered List							Ordered List
+e.x: 
+
+### Unordered List							
 ```
 <ul>													
 	<li>Item 1</li>							
@@ -46,22 +47,20 @@ e.x: Unordered List							Ordered List
 	<li>Item 3</li>
 </ol>
 ```
-More on ordered lists
+### More on ordered lists
 The type of “numbering” can be specified by the type attribute
 type=“A” and type=“a” mean capital and lowercase letters.
 type=“I” and type=“i” mean capital and lowercase roman numerals.
-Containers:
+### Containers:
 We need containers in HTML otherwise content could only flow from top to bottom. 
-The <div> tag describes a basic kind of container. 
+The `<div>` tag describes a basic kind of container. 
 The other containers do the same thing as the <div> tag but mean something different. So, it is good practice to use them whenever applicable.
-The <article> tag specifies independent, self-contained content.
-The <aside> tag specifies content related to surrounding content, like a sidebar.
-The <header> tag should contain navigation links or heading elements for a webpage, or a section or article.
-The <main> tag specifies the main content of a webpage, and should only exist once in an HTML document.
-The <section> tag specifies a section of a webpage that contains content with a similar theme.
-e.x:		<div>		
-				HTML elements.
-			</div>
+The `<article>` tag specifies independent, self-contained content.
+The `<aside>` tag specifies content related to surrounding content, like a sidebar.
+The `<header>` tag should contain navigation links or heading elements for a webpage, or a section or article.
+The `<main>` tag specifies the main content of a webpage, and should only exist once in an HTML document.
+The `<section>` tag specifies a section of a webpage that contains content with a similar theme.
+e.x:		<div>HTML elements.</div>
 
 			Other containers:
 			<article>
@@ -71,7 +70,7 @@ e.x:		<div>
 			<section>
 Now we have a basic ability to describe content in an HTML document, but we how do we make it look pretty? This is were CSS comes in.
 CSS is a language for styling HTML elements and can be integrated with HTML in 3 ways.
-CSS Syntax:
+# CSS Syntax:
 The structure of a statement in CSS involves selecting an HTML element(s), followed be a list of properties separated by semicolons that describe the visual style. 
 e.x:
 element {
